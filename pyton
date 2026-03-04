@@ -1,0 +1,16 @@
+tipo = input("digite o tipo de conta (corrente/poupanca): ").lower()
+valor = float(input("digite o valor da movimentacao: "))
+if tipo == "corrente": 
+    if valor <= 500:
+        tarifa = valor * 0.30 
+    else:
+        valor * 0.20
+elif tipo  == "poupanca":
+    if valor <= 500:
+        tarifa = valor * 0.10 
+    else:
+        valor * 0.05
+else:
+    print("erro: tipo de conta invalido.")
+    exit()
+    print(f"tarifa a pagar: R$ {tarifa:.2f}")
